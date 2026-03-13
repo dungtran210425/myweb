@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý ký túc xá</title>
+    <link rel ="shortcut icon" type="image/x-icon" href="images/img.png">
+</head>
+<body>
+<h1 style="text-align:center;">
+    <img src="images/img.png" alt="" style="width:60px;height:60px;">
+    QUẢN LÝ KÝ TÚC XÁ
+    <img src="images/img.png" alt="" style="width:60px;height:60px;">
+</h1>
+<table border="1" style="width:400px;height:150px;">
+    <tr>
+        <th colspan="2" style="background-color: lightblue;">THÔNG TIN SINH VIÊN </th>
+    </tr>
+    <tr>
+        <th>Mã Sinh Viên</th>
+        <td style="text-align:center;">
+            <input type="number" id="maSV" style="width:150px;" >
+        </td>
+    </tr>
+    <tr>
+        <th>Họ tên</th>
+        <td style="text-align:center;">
+            <input type="text" id="hoTen" style="width:150px;">
+        </td>
+    </tr>
+    <tr>
+        <th>Mã nhà</th>
+        <td style="text-align:center;">
+            <input type="text" id="maNha" style="width:150px;">
+        </td>
+    </tr>
+    <tr>
+        <th>Mã phòng</th>
+        <td style="text-align:center;">
+            <input type="text" id="maPhong" style="width:150px;">
+        </td>
+    </tr>
+    <tr>
+        <th>Ảnh</th>
+        <td style="text-align:center;">
+            <input type="text" id="anh" style="width:150px;">
+        </td>
+    </tr>
+    <tr>
+        <td></td>
+        <td style="text-align:center;">
+            <button onclick="add()">ADD</button>
+        </td>
+    </tr>
+</table>
+
+<br>
+
+<table border="1" align="right" style="width:800px;height:50px;margin-top:-205px;text-align:center;">
+    <thead>
+    <tr>
+        <th colspan="6" style="background-color: lightblue;">DANH SÁCH SINH VIÊN THUÊ</th>
+    </tr>
+    <tr>
+        <th>Mã SV</th>
+        <th>Họ tên</th>
+        <th>Mã nhà</th>
+        <th>Mã phòng</th>
+        <th>Ảnh</th>
+        <th>Tùy chọn</th>
+    </tr>
+    </thead>
+    <tbody id="dataTable"></tbody>
+</table>
+
+<script src="js/Students.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
